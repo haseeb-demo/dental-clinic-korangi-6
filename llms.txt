@@ -1,0 +1,9 @@
+# /Dental Clinic Korangi 6/
+
+Canonical Origin: https://haseeb-demo.github.io/dental-clinic-korangi-6
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dental-clinic-korangi-6/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dental-clinic-korangi-6/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dental-clinic-korangi-6/robots.txt): Crawler rules and permissions.
